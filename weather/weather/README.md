@@ -26,10 +26,12 @@ This application allows users to search for any city and check its current weath
 Weather-web/
 │
 ├── weather/
-│   └── index.html
+│   └── weather/
+│       ├── index.html
+│       ├── README.md
+│       ├── script.js
+│       └── style.css
 │
-├── script.js
-├── style.css
 └── README.md
 ```
 
@@ -57,7 +59,7 @@ cd Weather-web
 
 **3. Run the application**
 
-Open the `weather/index.html` file in your web browser.
+Open `weather/weather/index.html` in your web browser.
 
 No additional server setup is required.
 
